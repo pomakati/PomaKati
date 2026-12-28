@@ -172,7 +172,6 @@ The following inventory identifies the technologies, environments, platforms, an
 ![Zephyr](https://img.shields.io/badge/Zephyr_RTOS-6B9BD1?style=flat-square&logo=zephyr&logoColor=white)
 ![FreeRTOS](https://img.shields.io/badge/FreeRTOS-5C2D91?style=flat-square)
 ![PlatformIO](https://img.shields.io/badge/PlatformIO-F5822A?style=flat-square&logo=platformio&logoColor=white)
-![ESP-IDF](https://img.shields.io/badge/ESP--IDF-E7352C?style=flat-square&logo=espressif&logoColor=white)
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
