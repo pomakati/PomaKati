@@ -184,7 +184,6 @@ The following inventory identifies the technologies, environments, platforms, an
 
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
 ![Arduino IDE](https://img.shields.io/badge/Arduino_IDE-00979D?style=flat-square&logo=arduino&logoColor=white)
-![Espressif](https://img.shields.io/badge/ESP- E7352C?style=flat-square&logo=espressif&logoColor=white)
 ![ESPHome](https://img.shields.io/badge/ESPHome-000000?style=flat-square)
 ![STM32CubeIDE](https://img.shields.io/badge/STM32CubeIDE-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)
 ![SEGGER](https://img.shields.io/badge/SEGGER_J--Link%20%2F%20J--Trace-005A9C?style=flat-square)
